@@ -1,0 +1,76 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 900" width="1600" height="900">
+  <defs>
+    <linearGradient id="bg2" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#090E1A"/>
+      <stop offset="100%" stop-color="#131B33"/>
+    </linearGradient>
+    <linearGradient id="stepGrad" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="#6366F1"/>
+      <stop offset="100%" stop-color="#06B6D4"/>
+    </linearGradient>
+  </defs>
+  <rect width="1600" height="900" fill="url(#bg2)"/>
+  <text x="80" y="96" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="42" font-weight="700">How Anna Works: One Conversation, Coordinated Execution</text>
+  <text x="80" y="138" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="22">No agent wiring required — describe the goal and stay in control of key decisions</text>
+
+  <!-- Step 1 -->
+  <rect x="80" y="210" width="440" height="520" rx="24" fill="#131C31" stroke="#334155" stroke-width="2"/>
+  <circle cx="145" cy="275" r="30" fill="url(#stepGrad)"/>
+  <text x="145" y="285" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">1</text>
+  <text x="195" y="284" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">You Set the Goal</text>
+  <text x="115" y="345" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">Start a natural conversation just</text>
+  <text x="115" y="373" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">like messaging a teammate:</text>
+  <rect x="115" y="415" width="370" height="70" rx="14" fill="#1E293B" stroke="#475569"/>
+  <text x="140" y="457" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="20">"Draft the investor update"</text>
+  <rect x="115" y="505" width="370" height="70" rx="14" fill="#1E293B" stroke="#475569"/>
+  <text x="140" y="547" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="20">"Plan the team offsite"</text>
+  <text x="115" y="655" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="17">Zero prompt-engineering pipelines</text>
+  <text x="115" y="683" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="17">or manual model switching.</text>
+
+  <!-- Arrow 1->2 -->
+  <polygon points="535,470 568,452 568,488" fill="#38BDF8" transform="rotate(180 551 470)"/>
+
+  <!-- Step 2 -->
+  <rect x="580" y="210" width="440" height="520" rx="24" fill="#131C31" stroke="#6366F1" stroke-width="2.5"/>
+  <circle cx="645" cy="275" r="30" fill="url(#stepGrad)"/>
+  <text x="645" y="285" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">2</text>
+  <text x="695" y="284" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">Anna Organizes AI</text>
+  <text x="615" y="345" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">Anna brings in specialist AI</text>
+  <text x="615" y="373" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">colleagues and coordinates them:</text>
+  <rect x="615" y="415" width="175" height="52" rx="12" fill="#1D2B4E" stroke="#6366F1"/>
+  <text x="702" y="447" text-anchor="middle" fill="#C7D2FE" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">RESEARCH</text>
+  <rect x="810" y="415" width="175" height="52" rx="12" fill="#1D2B4E" stroke="#6366F1"/>
+  <text x="897" y="447" text-anchor="middle" fill="#C7D2FE" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">CONTENT</text>
+  <rect x="615" y="485" width="175" height="52" rx="12" fill="#1D2B4E" stroke="#06B6D4"/>
+  <text x="702" y="517" text-anchor="middle" fill="#A5F3FC" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">GROWTH</text>
+  <rect x="810" y="485" width="175" height="52" rx="12" fill="#1D2B4E" stroke="#06B6D4"/>
+  <text x="897" y="517" text-anchor="middle" fill="#A5F3FC" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">MARKET INTEL</text>
+  <rect x="615" y="555" width="175" height="52" rx="12" fill="#1D2B4E" stroke="#38BDF8"/>
+  <text x="702" y="587" text-anchor="middle" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">ADMIN / OPS</text>
+  <rect x="810" y="555" width="175" height="52" rx="12" fill="#1D2B4E" stroke="#38BDF8"/>
+  <text x="897" y="587" text-anchor="middle" fill="#BAE6FD" font-family="Segoe UI, Arial, sans-serif" font-size="17" font-weight="700">SUPPORT</text>
+  <text x="615" y="665" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="17">Humans &amp; AI stay in one shared</text>
+  <text x="615" y="693" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="17">conversational workspace.</text>
+
+  <!-- Arrow 2->3 -->
+  <polygon points="1035,470 1068,452 1068,488" fill="#38BDF8" transform="rotate(180 1051 470)"/>
+
+  <!-- Step 3 -->
+  <rect x="1080" y="210" width="440" height="520" rx="24" fill="#131C31" stroke="#22D3EE" stroke-width="2.5"/>
+  <circle cx="1145" cy="275" r="30" fill="url(#stepGrad)"/>
+  <text x="1145" y="285" text-anchor="middle" fill="#FFFFFF" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">3</text>
+  <text x="1195" y="284" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="26" font-weight="700">You Make the Call</text>
+  <text x="1115" y="345" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">Anna brings back finished work</text>
+  <text x="1115" y="373" fill="#CBD5E1" font-family="Segoe UI, Arial, sans-serif" font-size="19">and only surfaces real decisions:</text>
+  <rect x="1115" y="420" width="370" height="175" rx="18" fill="#0E2538" stroke="#34D399" stroke-width="2"/>
+  <text x="1140" y="458" fill="#34D399" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="700">NEEDS YOU</text>
+  <text x="1140" y="494" fill="#F8FAFC" font-family="Segoe UI, Arial, sans-serif" font-size="22" font-weight="700">Pricing page, version B</text>
+  <rect x="1140" y="520" width="135" height="46" rx="10" fill="#1E293B" stroke="#64748B"/>
+  <text x="1207" y="549" text-anchor="middle" fill="#E2E8F0" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="600">Change</text>
+  <rect x="1295" y="520" width="160" height="46" rx="10" fill="#10B981"/>
+  <text x="1375" y="549" text-anchor="middle" fill="#06281E" font-family="Segoe UI, Arial, sans-serif" font-size="18" font-weight="700">Approve</text>
+  <text x="1115" y="655" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="17">Results, not more tabs.</text>
+  <text x="1115" y="683" fill="#94A3B8" font-family="Segoe UI, Arial, sans-serif" font-size="17">Decisions, not busywork.</text>
+
+  <text x="80" y="838" fill="#64748B" font-family="Segoe UI, Arial, sans-serif" font-size="18">@annaos_ai · Private preview waitlist open at https://annaos.ai/ · A product by Causis Research</text>
+</svg>
